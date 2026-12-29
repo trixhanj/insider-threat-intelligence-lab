@@ -1,0 +1,178 @@
+Event_ID,Employee_ID,Department,Job_Role,Authorized_Access,Timestamp,Activity_Type,Data_Classification,Files_Affected,Access_Result,After_Hours,Risk_Level,Alert_Reason
+EVT-023,EMP-180,Information Technology,IT Support Analyst,Internal,2026-12-04 14:31,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-069,EMP-038,Operations,Operations Coordinator,Internal,2026-12-04 17:33,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-092,EMP-217,Operations,Operations Analyst,Confidential,2026-12-04 14:04,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-115,EMP-146,Human Resources,Recruiter,Confidential,2026-12-04 10:35,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-161,EMP-004,Finance,Accountant,Confidential,2026-12-04 13:37,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-184,EMP-183,Finance,Financial Analyst,Confidential,2026-12-04 10:08,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-246,EMP-209,Information Technology,System Administrator,Restricted,2026-12-05 22:06,File Download,Restricted,146,Allowed,Yes,High,Bulk Restricted File Download
+EVT-276,EMP-168,Operations,Operations Coordinator,Internal,2026-12-05 16:12,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-287,EMP-221,Engineering,Software Engineer,Restricted,2026-12-05 22:17,File Download,Restricted,187,Allowed,Yes,High,Bulk Restricted File Download
+EVT-299,EMP-097,Operations,Operations Analyst,Confidential,2026-12-05 12:43,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-322,EMP-026,Human Resources,Recruiter,Confidential,2026-12-05 09:14,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-368,EMP-134,Finance,Accountant,Confidential,2026-12-05 12:16,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-391,EMP-063,Finance,Financial Analyst,Confidential,2026-12-05 08:47,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-460,EMP-100,Information Technology,IT Support Analyst,Internal,2026-12-06 08:20,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-506,EMP-227,Operations,Operations Analyst,Confidential,2026-12-06 11:22,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-529,EMP-156,Human Resources,Recruiter,Confidential,2026-12-06 17:53,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-574,EMP-191,Engineering,Software Engineer,Restricted,2026-12-06 23:34,File Download,Restricted,124,Allowed,Yes,High,Bulk Restricted File Download
+EVT-575,EMP-014,Finance,Accountant,Confidential,2026-12-06 10:55,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-598,EMP-193,Finance,Financial Analyst,Confidential,2026-12-06 17:26,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-667,EMP-230,Information Technology,IT Support Analyst,Internal,2026-12-07 16:59,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-713,EMP-088,Operations,Operations Coordinator,Internal,2026-12-07 10:01,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-736,EMP-017,Operations,Operations Analyst,Confidential,2026-12-07 16:32,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-779,EMP-175,Human Resources,HR Specialist,Restricted,2026-12-07 21:29,File Download,Restricted,154,Allowed,Yes,High,Bulk Restricted File Download
+EVT-782,EMP-144,Finance,Accountant,Confidential,2026-12-07 09:34,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-805,EMP-073,Finance,Financial Analyst,Confidential,2026-12-07 16:05,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-861,EMP-161,Engineering,Software Engineer,Restricted,2026-12-08 21:51,File Download,Restricted,236,Allowed,Yes,High,Bulk Restricted File Download
+EVT-874,EMP-110,Information Technology,IT Support Analyst,Internal,2026-12-08 22:34,File Access,Restricted,1,Denied,Yes,Medium,Denied Access Attempt
+EVT-920,EMP-218,Operations,Operations Coordinator,Internal,2026-12-08 08:40,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-943,EMP-147,Operations,Operations Analyst,Confidential,2026-12-08 15:11,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-966,EMP-076,Human Resources,Recruiter,Confidential,2026-12-08 11:42,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1012,EMP-203,Finance,Financial Analyst,Confidential,2026-12-09 14:44,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1025,EMP-152,Engineering,Design Engineer,Restricted,2026-12-09 22:35,File Download,Restricted,225,Allowed,Yes,High,Bulk Restricted File Download
+EVT-1066,EMP-145,Human Resources,HR Specialist,Restricted,2026-12-09 22:46,File Download,Restricted,91,Allowed,Yes,High,Bulk Restricted File Download
+EVT-1081,EMP-240,Information Technology,IT Support Analyst,Internal,2026-12-09 14:17,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1127,EMP-098,Operations,Operations Coordinator,Internal,2026-12-09 17:19,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1148,EMP-131,Engineering,Software Engineer,Restricted,2026-12-09 23:08,File Download,Restricted,173,Allowed,Yes,High,Bulk Restricted File Download
+EVT-1150,EMP-027,Operations,Operations Analyst,Confidential,2026-12-09 13:50,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1173,EMP-206,Human Resources,Recruiter,Confidential,2026-12-09 10:21,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1219,EMP-064,Finance,Accountant,Confidential,2026-12-10 13:23,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1242,EMP-243,Finance,Financial Analyst,Confidential,2026-12-10 09:54,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1271,EMP-129,Information Technology,System Administrator,Restricted,2026-12-10 23:41,File Download,Restricted,121,Allowed,Yes,High,Bulk Restricted File Download
+EVT-1288,EMP-120,Information Technology,IT Support Analyst,Internal,2026-12-10 12:56,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1312,EMP-122,Engineering,Design Engineer,Restricted,2026-12-10 23:52,File Download,Restricted,162,Allowed,Yes,High,Bulk Restricted File Download
+EVT-1334,EMP-228,Operations,Operations Coordinator,Internal,2026-12-10 15:58,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1353,EMP-115,Human Resources,HR Specialist,Restricted,2026-12-10 21:03,File Download,Restricted,203,Allowed,Yes,High,Bulk Restricted File Download
+EVT-1357,EMP-157,Operations,Operations Analyst,Confidential,2026-12-10 12:29,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1380,EMP-086,Human Resources,Recruiter,Confidential,2026-12-10 09:00,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1426,EMP-194,Finance,Accountant,Confidential,2026-12-11 12:02,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1435,EMP-101,Engineering,Software Engineer,Restricted,2026-12-11 21:25,File Download,Restricted,110,Allowed,Yes,High,Bulk Restricted File Download
+EVT-1449,EMP-123,Finance,Financial Analyst,Confidential,2026-12-11 08:33,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1541,EMP-108,Operations,Operations Coordinator,Internal,2026-12-11 14:37,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1558,EMP-099,Information Technology,System Administrator,Restricted,2026-12-11 21:58,File Download,Restricted,233,Allowed,Yes,High,Bulk Restricted File Download
+EVT-1564,EMP-037,Operations,Operations Analyst,Confidential,2026-12-11 11:08,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1587,EMP-216,Human Resources,Recruiter,Confidential,2026-12-11 17:39,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1599,EMP-092,Engineering,Design Engineer,Restricted,2026-12-11 22:09,File Download,Restricted,99,Allowed,Yes,High,Bulk Restricted File Download
+EVT-1633,EMP-074,Finance,Accountant,Confidential,2026-12-12 10:41,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1640,EMP-085,Human Resources,HR Specialist,Restricted,2026-12-12 22:20,File Download,Restricted,140,Allowed,Yes,High,Bulk Restricted File Download
+EVT-1656,EMP-003,Finance,Financial Analyst,Confidential,2026-12-12 17:12,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1722,EMP-071,Engineering,Software Engineer,Restricted,2026-12-12 22:42,File Download,Restricted,222,Allowed,Yes,High,Bulk Restricted File Download
+EVT-1725,EMP-040,Information Technology,IT Support Analyst,Internal,2026-12-12 16:45,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1771,EMP-167,Operations,Operations Analyst,Confidential,2026-12-12 09:47,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1794,EMP-096,Human Resources,Recruiter,Confidential,2026-12-12 16:18,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1840,EMP-204,Finance,Accountant,Confidential,2026-12-13 09:20,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1845,EMP-069,Information Technology,System Administrator,Restricted,2026-12-13 23:15,File Download,Restricted,170,Allowed,Yes,High,Bulk Restricted File Download
+EVT-1863,EMP-133,Finance,Financial Analyst,Confidential,2026-12-13 15:51,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1886,EMP-062,Engineering,Design Engineer,Restricted,2026-12-13 23:26,File Download,Restricted,211,Allowed,Yes,High,Bulk Restricted File Download
+EVT-1927,EMP-055,Human Resources,HR Specialist,Restricted,2026-12-13 23:37,File Download,Restricted,77,Allowed,Yes,High,Bulk Restricted File Download
+EVT-1932,EMP-170,Information Technology,IT Support Analyst,Internal,2026-12-13 15:24,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-1978,EMP-028,Operations,Operations Coordinator,Internal,2026-12-13 08:26,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2001,EMP-226,Human Resources,Recruiter,Confidential,2026-12-13 14:57,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2047,EMP-084,Finance,Accountant,Confidential,2026-12-14 17:59,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2070,EMP-013,Finance,Financial Analyst,Confidential,2026-12-14 14:30,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2132,EMP-039,Information Technology,System Administrator,Restricted,2026-12-14 21:32,File Download,Restricted,107,Allowed,Yes,High,Bulk Restricted File Download
+EVT-2139,EMP-050,Information Technology,IT Support Analyst,Internal,2026-12-14 14:03,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2173,EMP-032,Engineering,Design Engineer,Restricted,2026-12-14 21:43,File Download,Restricted,148,Allowed,Yes,High,Bulk Restricted File Download
+EVT-2185,EMP-158,Operations,Operations Coordinator,Internal,2026-12-14 21:55,File Access,Restricted,1,Denied,Yes,Medium,Denied Access Attempt
+EVT-2208,EMP-087,Operations,Operations Analyst,Confidential,2026-12-14 13:36,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2214,EMP-025,Human Resources,HR Specialist,Restricted,2026-12-15 21:54,File Download,Restricted,189,Allowed,Yes,High,Bulk Restricted File Download
+EVT-2231,EMP-016,Human Resources,Recruiter,Confidential,2026-12-15 10:07,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2254,EMP-214,Finance,Accountant,Confidential,2026-12-15 16:38,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2277,EMP-143,Finance,Financial Analyst,Confidential,2026-12-15 13:09,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2346,EMP-180,Information Technology,IT Support Analyst,Internal,2026-12-15 12:42,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2392,EMP-038,Operations,Operations Coordinator,Internal,2026-12-15 15:44,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2415,EMP-217,Operations,Operations Analyst,Confidential,2026-12-16 12:15,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2419,EMP-009,Information Technology,System Administrator,Restricted,2026-12-16 22:49,File Download,Restricted,219,Allowed,Yes,High,Bulk Restricted File Download
+EVT-2438,EMP-146,Human Resources,Recruiter,Confidential,2026-12-16 08:46,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2460,EMP-002,Engineering,Design Engineer,Restricted,2026-12-16 23:00,File Download,Restricted,85,Allowed,Yes,High,Bulk Restricted File Download
+EVT-2484,EMP-004,Finance,Accountant,Confidential,2026-12-16 11:48,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2553,EMP-060,Information Technology,IT Support Analyst,Internal,2026-12-16 11:21,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2599,EMP-168,Operations,Operations Coordinator,Internal,2026-12-16 14:23,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2622,EMP-097,Operations,Operations Analyst,Confidential,2026-12-17 22:42,File Access,Restricted,1,Denied,Yes,Medium,Denied Access Attempt
+EVT-2645,EMP-026,Human Resources,Recruiter,Confidential,2026-12-17 17:25,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2691,EMP-134,Finance,Accountant,Confidential,2026-12-17 10:27,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2706,EMP-229,Information Technology,System Administrator,Restricted,2026-12-17 21:06,File Download,Restricted,156,Allowed,Yes,High,Bulk Restricted File Download
+EVT-2714,EMP-063,Finance,Financial Analyst,Confidential,2026-12-17 16:58,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2747,EMP-222,Engineering,Design Engineer,Restricted,2026-12-17 21:17,File Download,Restricted,197,Allowed,Yes,High,Bulk Restricted File Download
+EVT-2760,EMP-190,Information Technology,IT Support Analyst,Internal,2026-12-17 10:00,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2806,EMP-048,Operations,Operations Coordinator,Internal,2026-12-17 13:02,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2829,EMP-227,Operations,Operations Analyst,Confidential,2026-12-18 09:33,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2852,EMP-156,Human Resources,Recruiter,Confidential,2026-12-18 16:04,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2898,EMP-014,Finance,Accountant,Confidential,2026-12-18 09:06,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2921,EMP-193,Finance,Financial Analyst,Confidential,2026-12-18 15:37,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2990,EMP-230,Information Technology,IT Support Analyst,Internal,2026-12-18 15:10,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-2993,EMP-199,Information Technology,System Administrator,Restricted,2026-12-18 22:23,File Download,Restricted,93,Allowed,Yes,High,Bulk Restricted File Download
+EVT-3013,EMP-178,Operations,Operations Coordinator,Internal,2026-12-19 11:41,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-3034,EMP-211,Engineering,Software Engineer,Restricted,2026-12-19 22:34,File Download,Restricted,134,Allowed,Yes,High,Bulk Restricted File Download
+EVT-3036,EMP-107,Operations,Operations Analyst,Confidential,2026-12-19 08:12,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-3059,EMP-036,Human Resources,Recruiter,Confidential,2026-12-19 23:29,File Access,Restricted,1,Denied,Yes,Medium,Denied Access Attempt
+EVT-3105,EMP-144,Finance,Accountant,Confidential,2026-12-19 17:45,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-3128,EMP-073,Finance,Financial Analyst,Confidential,2026-12-19 14:16,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-3197,EMP-110,Information Technology,IT Support Analyst,Internal,2026-12-19 13:49,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-3243,EMP-218,Operations,Operations Coordinator,Internal,2026-12-20 16:51,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-3266,EMP-166,Human Resources,Recruiter,Confidential,2026-12-20 13:22,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-3312,EMP-024,Finance,Accountant,Confidential,2026-12-20 16:24,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-3321,EMP-181,Engineering,Software Engineer,Restricted,2026-12-20 23:51,File Download,Restricted,246,Allowed,Yes,High,Bulk Restricted File Download
+EVT-3335,EMP-203,Finance,Financial Analyst,Confidential,2026-12-20 12:55,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-3404,EMP-240,Information Technology,IT Support Analyst,Internal,2026-12-20 12:28,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-3450,EMP-098,Operations,Operations Coordinator,Internal,2026-12-21 15:30,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-3473,EMP-027,Operations,Operations Analyst,Confidential,2026-12-21 12:01,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-3496,EMP-206,Human Resources,Recruiter,Confidential,2026-12-21 21:16,File Access,Restricted,1,Denied,Yes,Medium,Denied Access Attempt
+EVT-3519,EMP-154,Finance,Accountant,Confidential,2026-12-21 15:03,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-3526,EMP-165,Human Resources,HR Specialist,Restricted,2026-12-21 21:46,File Download,Restricted,101,Allowed,Yes,High,Bulk Restricted File Download
+EVT-3542,EMP-083,Finance,Financial Analyst,Confidential,2026-12-21 11:34,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-3608,EMP-151,Engineering,Software Engineer,Restricted,2026-12-21 22:08,File Download,Restricted,183,Allowed,Yes,High,Bulk Restricted File Download
+EVT-3611,EMP-120,Information Technology,IT Support Analyst,Internal,2026-12-22 11:07,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-3657,EMP-228,Operations,Operations Coordinator,Internal,2026-12-22 14:09,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-3680,EMP-157,Operations,Operations Analyst,Confidential,2026-12-22 10:40,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-3703,EMP-086,Human Resources,Recruiter,Confidential,2026-12-22 17:11,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-3749,EMP-194,Finance,Accountant,Confidential,2026-12-22 10:13,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-3772,EMP-142,Engineering,Design Engineer,Restricted,2026-12-22 22:52,File Download,Restricted,172,Allowed,Yes,High,Bulk Restricted File Download
+EVT-3813,EMP-135,Human Resources,HR Specialist,Restricted,2026-12-23 23:03,File Download,Restricted,213,Allowed,Yes,High,Bulk Restricted File Download
+EVT-3818,EMP-250,Information Technology,IT Support Analyst,Internal,2026-12-23 09:46,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-3864,EMP-108,Operations,Operations Coordinator,Internal,2026-12-23 12:48,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-3887,EMP-037,Operations,Operations Analyst,Confidential,2026-12-23 09:19,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-3895,EMP-121,Engineering,Software Engineer,Restricted,2026-12-23 23:25,File Download,Restricted,120,Allowed,Yes,High,Bulk Restricted File Download
+EVT-3910,EMP-216,Human Resources,Recruiter,Confidential,2026-12-23 15:50,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-3956,EMP-074,Finance,Accountant,Confidential,2026-12-23 08:52,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-3979,EMP-003,Finance,Financial Analyst,Confidential,2026-12-23 15:23,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-4018,EMP-119,Information Technology,System Administrator,Restricted,2026-12-24 23:58,File Download,Restricted,243,Allowed,Yes,High,Bulk Restricted File Download
+EVT-4025,EMP-130,Information Technology,IT Support Analyst,Internal,2026-12-24 08:25,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-4059,EMP-112,Engineering,Design Engineer,Restricted,2026-12-24 21:09,File Download,Restricted,109,Allowed,Yes,High,Bulk Restricted File Download
+EVT-4071,EMP-238,Operations,Operations Coordinator,Internal,2026-12-24 11:27,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-4094,EMP-167,Operations,Operations Analyst,Confidential,2026-12-24 17:58,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-4100,EMP-105,Human Resources,HR Specialist,Restricted,2026-12-24 21:20,File Download,Restricted,150,Allowed,Yes,High,Bulk Restricted File Download
+EVT-4117,EMP-096,Human Resources,Recruiter,Confidential,2026-12-24 14:29,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-4163,EMP-204,Finance,Accountant,Confidential,2026-12-24 17:31,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-4182,EMP-091,Engineering,Software Engineer,Restricted,2026-12-24 21:42,File Download,Restricted,232,Allowed,Yes,High,Bulk Restricted File Download
+EVT-4186,EMP-133,Finance,Financial Analyst,Confidential,2026-12-24 14:02,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-4278,EMP-118,Operations,Operations Coordinator,Internal,2026-12-25 10:06,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-4301,EMP-047,Operations,Operations Analyst,Confidential,2026-12-25 16:37,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-4305,EMP-089,Information Technology,System Administrator,Restricted,2026-12-25 22:15,File Download,Restricted,180,Allowed,Yes,High,Bulk Restricted File Download
+EVT-4324,EMP-226,Human Resources,Recruiter,Confidential,2026-12-25 13:08,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-4346,EMP-082,Engineering,Design Engineer,Restricted,2026-12-25 22:26,File Download,Restricted,221,Allowed,Yes,High,Bulk Restricted File Download
+EVT-4370,EMP-084,Finance,Accountant,Confidential,2026-12-25 22:50,File Access,Restricted,1,Denied,Yes,Medium,Denied Access Attempt
+EVT-4387,EMP-075,Human Resources,HR Specialist,Restricted,2026-12-25 22:37,File Download,Restricted,87,Allowed,Yes,High,Bulk Restricted File Download
+EVT-4393,EMP-013,Finance,Financial Analyst,Confidential,2026-12-25 12:41,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-4462,EMP-050,Information Technology,IT Support Analyst,Internal,2026-12-26 12:14,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-4469,EMP-061,Engineering,Software Engineer,Restricted,2026-12-26 22:59,File Download,Restricted,169,Allowed,Yes,High,Bulk Restricted File Download
+EVT-4508,EMP-177,Operations,Operations Analyst,Confidential,2026-12-26 15:16,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-4531,EMP-106,Human Resources,Recruiter,Confidential,2026-12-26 11:47,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-4577,EMP-214,Finance,Accountant,Confidential,2026-12-26 14:49,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-4592,EMP-059,Information Technology,System Administrator,Restricted,2026-12-26 23:32,File Download,Restricted,117,Allowed,Yes,High,Bulk Restricted File Download
+EVT-4600,EMP-143,Finance,Financial Analyst,Confidential,2026-12-26 11:20,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-4633,EMP-052,Engineering,Design Engineer,Restricted,2026-12-27 23:43,File Download,Restricted,158,Allowed,Yes,High,Bulk Restricted File Download
+EVT-4669,EMP-180,Information Technology,IT Support Analyst,Internal,2026-12-27 10:53,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-4674,EMP-045,Human Resources,HR Specialist,Restricted,2026-12-27 23:54,File Download,Restricted,199,Allowed,Yes,High,Bulk Restricted File Download
+EVT-4715,EMP-038,Operations,Operations Coordinator,Internal,2026-12-27 13:55,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-4738,EMP-217,Operations,Operations Analyst,Confidential,2026-12-27 10:26,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-4784,EMP-094,Finance,Accountant,Confidential,2026-12-27 13:28,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-4807,EMP-023,Finance,Financial Analyst,Confidential,2026-12-27 23:37,File Access,Restricted,1,Denied,Yes,Medium,Denied Access Attempt
+EVT-4876,EMP-060,Information Technology,IT Support Analyst,Internal,2026-12-28 09:32,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-4879,EMP-029,Information Technology,System Administrator,Restricted,2026-12-28 21:49,File Download,Restricted,229,Allowed,Yes,High,Bulk Restricted File Download
+EVT-4920,EMP-022,Engineering,Design Engineer,Restricted,2026-12-28 22:00,File Download,Restricted,95,Allowed,Yes,High,Bulk Restricted File Download
+EVT-4922,EMP-168,Operations,Operations Coordinator,Internal,2026-12-28 12:34,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-4945,EMP-097,Operations,Operations Analyst,Confidential,2026-12-28 09:05,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
+EVT-4961,EMP-015,Human Resources,HR Specialist,Restricted,2026-12-28 22:11,File Download,Restricted,136,Allowed,Yes,High,Bulk Restricted File Download
+EVT-4968,EMP-026,Human Resources,Recruiter,Confidential,2026-12-28 15:36,File Access,Restricted,1,Denied,No,Medium,Denied Access Attempt
