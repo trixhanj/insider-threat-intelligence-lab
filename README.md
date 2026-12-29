@@ -6,6 +6,10 @@ An independent security intelligence project that transforms synthetic corporate
 **Analysis period:** December 1–28, 2026  
 **Scope:** Synthetic data and simulated security investigations
 
+## Executive Dashboard
+
+![Insider Threat Intelligence Dashboard](03%20-%20Tableau%20Dashboard/Executive_Dashboard.png)
+
 ## Results at a glance
 
 | Metric | Result |
